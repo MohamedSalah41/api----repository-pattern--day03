@@ -38,8 +38,8 @@
 ---
 
 ## Task 6 – Create the Generic Repository Interface
-- [ ] Create `Repositories/IGenericRepository.cs`
-- [ ] Define the following methods:
+- [x] Create `Repositories/IGenericRepository.cs`
+- [x] Define the following methods:
   - `IEnumerable<T> GetAll()`
   - `T GetByID(int id)`
   - `void Add(T entity)`
@@ -50,19 +50,19 @@
 ---
 
 ## Task 7 – Implement the Generic Repository
-- [ ] Create `Repositories/GenericRepository.cs` implementing `IGenericRepository<T>`
-- [ ] Inject `AppDbContext` via constructor
-- [ ] Implement all methods using `DbContext` (no direct DbContext calls outside this class)
+- [x] Create `Repositories/GenericRepository.cs` implementing `IGenericRepository<T>`
+- [x] Inject `AppDbContext` via constructor
+- [x] Implement all methods using `DbContext` (no direct DbContext calls outside this class)
 
 ---
 
 ## Task 8 – Register the Generic Repository in Program.cs
-- [ ] Register `IGenericRepository<T>` → `GenericRepository<T>` using `AddScoped` with the open generic syntax
+- [x] Register `IGenericRepository<T>` → `GenericRepository<T>` using `AddScoped` with the open generic syntax
 
 ---
 
 ## Task 9 – Create the Department DTO
-- [ ] Create `DTOs/DepartmentDTO.cs` with:
+- [x] Create `DTOs/DepartmentDTO.cs` with:
   - `DepartmentName`
   - `List<string> EmployeeNames` (the manager name, or expand as needed)
   - `int StudentsCount`
@@ -71,9 +71,9 @@
 ---
 
 ## Task 10 – Create the DepartmentController
-- [ ] Create `Controllers/DepartmentController.cs`
-- [ ] Inject `IGenericRepository<Department>` via constructor
-- [ ] Implement the following endpoints:
+- [x] Create `Controllers/DepartmentController.cs`
+- [x] Inject `IGenericRepository<Department>` via constructor
+- [x] Implement the following endpoints:
   - `GET /Department` → returns all departments as `DepartmentDTO` (custom GetAll)
   - `GET /Department/{id}` → returns a single department by ID
   - `POST /Department` → adds a new department
@@ -83,22 +83,22 @@
 ---
 
 ## Task 11 – Implement the Custom GetAll Endpoint
-- [ ] Map each `Department` to `DepartmentDTO`
-- [ ] Populate `EmployeeNames` (e.g., Manager name)
-- [ ] Calculate `StudentsCount` from the `Students` navigation property
-- [ ] Set `Msg` based on `StudentsCount > 1` → `"Overloaded"` else `"Normal"`
+- [x] Map each `Department` to `DepartmentDTO`
+- [x] Populate `EmployeeNames` (e.g., Manager name)
+- [x] Calculate `StudentsCount` from the `Students` navigation property
+- [x] Set `Msg` based on `StudentsCount > 1` → `"Overloaded"` else `"Normal"`
 
 ---
 
 ## Task 12 – Configure CORS in Program.cs
-- [ ] Add a CORS policy using `builder.Services.AddCors(...)`
-- [ ] Apply the policy with `app.UseCors(...)` in the middleware pipeline
+- [x] Add a CORS policy using `builder.Services.AddCors(...)`
+- [x] Apply the policy with `app.UseCors(...)` in the middleware pipeline
 
 ---
 
 ## Task 13 – Add and Apply EF Core Migration
-- [ ] Run `Add-Migration InitialCreate` in Package Manager Console
-- [ ] Run `Update-Database` to apply the migration
+- [x] Run `Add-Migration InitialCreate` in Package Manager Console
+- [x] Run `Update-Database` to apply the migration
 
 ---
 
